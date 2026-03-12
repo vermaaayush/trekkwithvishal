@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="About TrekkwithVishal – The story of Vishal and Nihal, two brothers building India's most passionate trekking community."/>
+  <title>About Us – TrekkwithVishal</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <style>
+    .about-section { padding: 80px 0; }
+    .story-block { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; margin-bottom:80px; }
+    .story-block.reverse { direction:rtl; }
+    .story-block.reverse > * { direction:ltr; }
+    .story-img { border-radius:var(--radius-lg); overflow:hidden; height:460px; }
+    .story-img img { width:100%; height:100%; object-fit:cover; }
+    .story-label { font-size:0.75rem; font-weight:700; letter-spacing:3px; color:var(--orange); text-transform:uppercase; margin-bottom:10px; display:block; }
+    .story-title { font-family:var(--font-heading); font-size:2.8rem; font-weight:900; text-transform:uppercase; color:var(--black); margin-bottom:16px; line-height:1.1; }
+    .story-text { color:var(--grey-mid); line-height:1.8; font-size:1rem; margin-bottom:18px; }
+    .mission-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+    .mission-card { background:var(--white); border-radius:var(--radius-md); padding:32px 24px; box-shadow:var(--shadow-sm); border:1px solid rgba(0,0,0,0.06); text-align:center; transition:var(--transition); }
+    .mission-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-lg); }
+    .mission-icon { font-size:2.5rem; margin-bottom:14px; }
+    .mission-title { font-family:var(--font-heading); font-size:1.4rem; font-weight:800; text-transform:uppercase; color:var(--black); margin-bottom:10px; }
+    .mission-text { font-size:0.88rem; color:var(--grey-mid); line-height:1.7; }
+    @media(max-width:768px) { .story-block { grid-template-columns:1fr; gap:32px; } .story-block.reverse { direction:ltr; } .mission-grid { grid-template-columns:1fr; } .story-img { height:300px; } }
+  </style>
+  <link rel="icon" type="image/png" href="assets/images/icon.png">
+  <link rel="icon" type="image/png" href="assets/images/icon.png">
+</head>
+<body>
+<!-- PRELOADER -->
+<div id="preloader">
+  <img src="assets/images/logo.png" alt="Loading..." class="preloader-logo">
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/images/logo.png" alt="TrekkwithVishal Logo" class="nav-logo-img">
+
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="upcoming-treks.html">Upcoming Hikes & Treks</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="testimonials.html">Stories</a>
+    </div>
+    <div class="nav-right">
+      <a href="https://wa.me/919996269997?text=Hi!%20I%20am%20interested%20in%20treks!" target="_blank" class="btn-book">📲 BOOK NOW</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="nav-mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="upcoming-treks.html">Upcoming Hikes & Treks</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="testimonials.html">Stories</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="page-header-bg" style="background-image:url('assets/images/hero_himalaya.png');"></div>
+  <div class="page-header-content">
+    <span class="section-label" style="color:rgba(255,255,255,0.6);">Our Story</span>
+    <h1 class="section-title" style="color:var(--white);">About <span style="color:var(--orange);">TrekkwithVishal</span></h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span>About Us</span></div>
+  </div>
+</div>
+
+<!-- OUR STORY -->
+<section class="about-section" style="background:var(--white);">
+  <div class="container">
+    <div class="story-block fade-up">
+      <!-- Using the group image the user recently uploaded to assets/images/gallery -->
+      <div class="story-img"><img src="assets/images/gallery/2.png" alt="The Brothers & Tribe"/></div>
+      <div>
+        <span class="story-label">The Brotherhood</span>
+        <h2 class="story-title">It's Not Just a Trip. <br/><span style="color:var(--blue-mid);">It's a Vibe.</span></h2>
+        
+        <p class="story-text">We’re two brothers from Bihar — and trust us, our hospitality hits different. We don’t just host people... we celebrate them. The moment someone joins our trip, they feel the warmth, the respect, and the pure heart that Bihar is known for.</p>
+        
+        <p class="story-text">Our mission? <strong>To become India’s No. 1 trekking company</strong> — and we’re racing toward it with full power.</p>
+        
+        <p class="story-text">What sets us apart is the energy we bring. The fun, the bonding, the comfort, the madness, the <em>"you’re-one-of-us-now"</em> vibe — it’s something people can’t find anywhere else.</p>
+        
+        <p class="story-text">Those who travel with us once don't just return... <strong>they become part of our tribe.</strong> They travel only with us because every trek turns into a blast, every destination becomes a memory, and every journey feels like an adventure with family.</p>
+        
+        <p class="story-text" style="font-weight:600; font-size:1.15rem; color:var(--blue-dark); margin-top:20px; line-height:1.6;">
+          With us, it’s not just a trip. <br/>
+          It’s a vibe. It’s an experience. It’s a feeling you’ll want again and again.
+        </p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR MISSION -->
+<section class="about-section" style="background:var(--grey-100);">
+  <div class="container text-center">
+    <span class="section-label">What Drives Us</span>
+    <h2 class="section-title">Our <span>Mission & Values</span></h2>
+    <p class="section-sub">We believe the mountains change people. Our mission is to make that transformation accessible to everyone.</p>
+    <div class="mission-grid">
+      <div class="mission-card fade-up"><div class="mission-icon">🌏</div><div class="mission-title">Build India's Largest Trekking Community</div><p class="mission-text">Our goal is to create a connected community of adventure lovers across India who share a passion for the mountains.</p></div>
+      <div class="mission-card fade-up"><div class="mission-icon">🛡️</div><div class="mission-title">Safe, Organized Experiences</div><p class="mission-text">Every trek is planned with safety protocols, experienced leaders, first aid, and emergency support systems.</p></div>
+      <div class="mission-card fade-up"><div class="mission-icon">💪</div><div class="mission-title">Empower Solo Travelers</div><p class="mission-text">We especially encourage solo travelers — especially solo female trekkers — to explore India's Himalayas fearlessly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="about-section" style="background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));">
+  <div class="container text-center">
+    <span class="section-label" style="color:rgba(255,255,255,0.6);">Our Philosophy</span>
+    <h2 class="section-title" style="color:var(--white);">Trek Philosophy</h2>
+    <p style="color:rgba(255,255,255,0.75);max-width:700px;margin:0 auto 40px;line-height:1.8;font-size:1.05rem;">We believe every trek is more than a physical journey — it's an opportunity to discover yourself, make lifelong friends, and connect with nature. We plan meticulously so you can be fully present in the experience.</p>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;">
+      <div style="background:rgba(255,255,255,0.1);border-radius:var(--radius-md);padding:24px 16px;border:1px solid rgba(255,255,255,0.15);"><div style="font-size:2rem;margin-bottom:10px;">🤝</div><div style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;color:var(--white);text-transform:uppercase;margin-bottom:6px;">Community</div><p style="font-size:0.8rem;color:rgba(255,255,255,0.65);">Friendships built in the mountains last forever</p></div>
+      <div style="background:rgba(255,255,255,0.1);border-radius:var(--radius-md);padding:24px 16px;border:1px solid rgba(255,255,255,0.15);"><div style="font-size:2rem;margin-bottom:10px;">🌱</div><div style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;color:var(--white);text-transform:uppercase;margin-bottom:6px;">Sustainability</div><p style="font-size:0.8rem;color:rgba(255,255,255,0.65);">Leave no trace — protect the trails we love</p></div>
+      <div style="background:rgba(255,255,255,0.1);border-radius:var(--radius-md);padding:24px 16px;border:1px solid rgba(255,255,255,0.15);"><div style="font-size:2rem;margin-bottom:10px;">⭐</div><div style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;color:var(--white);text-transform:uppercase;margin-bottom:6px;">Excellence</div><p style="font-size:0.8rem;color:rgba(255,255,255,0.65);">Premium experience at honest prices</p></div>
+      <div style="background:rgba(255,255,255,0.1);border-radius:var(--radius-md);padding:24px 16px;border:1px solid rgba(255,255,255,0.15);"><div style="font-size:2rem;margin-bottom:10px;">❤️</div><div style="font-family:var(--font-heading);font-size:1.1rem;font-weight:800;color:var(--white);text-transform:uppercase;margin-bottom:6px;">Passion</div><p style="font-size:0.8rem;color:rgba(255,255,255,0.65);">We do this because we love it, not just for profit</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-bg"></div>
+  <div class="cta-content">
+    <h2 class="section-title" style="color:var(--white);">Ready to Join the <span style="color:var(--orange);">Adventure?</span></h2>
+    <p style="color:rgba(255,255,255,0.75);margin-bottom:32px;">Book your first trek with us and become part of India's most passionate trekking family.</p>
+    <div class="cta-btns">🏔️ View Upcoming Treks</a>💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-centered">
+    <div class="footer-top-center">
+      <a href="index.html" class="footer-logo-center">
+        <img src="assets/images/logo.png" alt="TrekkwithVishal Logo">
+      </a>
+      <p class="footer-desc-center">Building India's most passionate trekking community.</p>
+    </div>
+    
+    <div class="footer-nav-center">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="upcoming-treks.html">Upcoming Hikes & Treks</a>
+      
+      <a href="gallery.html">Gallery</a>
+      <a href="testimonials.html">Stories</a>
+      
+    </div>
+
+    <div class="footer-bottom-center">
+     
+      <div class="footer-copy">© 2025 TrekkwithVishal.</div>
+    </div>
+  </div>
+</footer>
+<a id="float-wa" href="https://wa.me/919996269997?text=Hi!%20I%20am%20interested%20in%20treks!" target="_blank" title="WhatsApp"><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.133.558 4.122 1.534 5.854L0 24l6.334-1.513A11.955 11.955 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.922 0-3.728-.505-5.292-1.388l-.379-.225-3.932.938.987-3.839-.247-.393A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+

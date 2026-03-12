@@ -1,0 +1,19 @@
+# Automation Scripts
+update_*.js
+update_*.py
+update_*.ps1
+fix_chars_*.js
+add_preloader.js
+fix_chars.js
+update_cards.js
+update_cards.py
+
+# Temp Files
+new_nav.txt
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
